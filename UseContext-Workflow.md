@@ -1,7 +1,7 @@
 ## Using `useContext` in React Modules
 
 ### 1. Setting Up the Context:
-Before you can use context, you can create one.
+Create a context module in a separate file.
 
 ```jsx
 import { createContext } from 'react';
@@ -45,4 +45,4 @@ const ChildComponent = () => {
 ```
 
 ### 4. Modifying the Context:
-Share setter in Context to modify data from different context.
+Share setter in Context to modify data from different contexts.
