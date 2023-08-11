@@ -33,7 +33,7 @@ const ParentComponent = () => {
 ```
 
 ### 2.5 A Bit Extra with UseMemo (also required by airbnb eslint):
-Use useMemo to wrap the data for sharing.
+Use useMemo to wrap the data to memoize the context value. This way, the context value is recalculated only when totalRatings or setTotalRatings changes, preventing unnecessary re-renders in context consumers.
 ```jsx
   const sharedData = useMemo(() => {
     return { totalRatings, setTotalRatings };
