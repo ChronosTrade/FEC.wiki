@@ -49,12 +49,17 @@ git push -u origin feature/FEATURE_NAME
 8.3 Once the PR is approved, it gets merged into the main branch. 
 
 ### 9. Syncing Post-Merge, Checkout Main & Pull:
-After your feature has been merged, or when any other feature is merged, ensure you sync your local main branch.
+9.1 After your feature has been merged, or when any other feature is merged, ensure you sync your local main branch.
 ```
 git checkout main
 git pull
 ```
 
+### 10. When having a merge conflict
+10.1 Try to solve it locally, manually edit the file to fix the conflicting changes.
 
+10.2 Commit again with the resolved changes.
+
+10.3 Continue with the workflow.
 
 
