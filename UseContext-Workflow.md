@@ -33,7 +33,7 @@ const ParentComponent = () => {
 ```
 
 ### 2.5 A Bit Extra with UseMemo (also required by airbnb eslint):
-use useMemo to wrap the data for sharing.
+Use useMemo to wrap the data for sharing.
 ```jsx
   const sharedData = useMemo(() => {
     return { totalRatings, setTotalRatings };
