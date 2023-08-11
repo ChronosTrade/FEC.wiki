@@ -1,5 +1,7 @@
 ## Using `useContext` in React Modules
 
+[Official Doc](https://react.dev/reference/react/useContext)
+
 ### 1. Setting Up the Context:
 Create a context module in a separate file.
 
@@ -29,6 +31,15 @@ const ParentComponent = () => {
   );
 }
 ```
+
+### 2.5 A Bit Extra with UseMemo (also required by airbnb eslint):
+use useMemo to wrap the data for sharing.
+```jsx
+  const sharedData = useMemo(() => {
+    return { totalRatings, setTotalRatings };
+  }, [totalRatings, setTotalRatings]);
+```
+
 
 ### 3. Consuming the Context:
 In child component, or nested component, you can access the shared data using the `useContext`.
